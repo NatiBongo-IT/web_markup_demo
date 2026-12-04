@@ -704,6 +704,10 @@ p > .button {
 
 /* ===== Smartphone: 768px and smaller ===== */
 @media (max-width: 768px) {
+		main {
+		padding: 2rem 1.25rem;
+	}
+
 	.feature,
 	.activity {
 		grid-template-columns: 1fr;
@@ -735,6 +739,65 @@ p > .button {
 		width: 100%;
 	}
 
+	.page-intro,
+	.info-box,
+	table,
+	form.contact-form,
+	form.contact-form fieldset,
+	.tip-box {
+		width: 100%;
+	}
+
+	.page-intro > p:last-of-type,
+	.info-box > p:last-of-type {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.75rem;
+		margin-bottom: 0;
+	}
+
+	.page-intro > p:last-of-type .button,
+	.info-box > p:last-of-type .button {
+		width: 100%;
+		margin: 0;
+		text-align: center;
+	}
+
+	.info-box {
+		padding: 2rem 1.25rem;
+		text-align: center;
+	}
+
+	.info-box p {
+		text-indent: 0;
+	}
+
+	table {
+		table-layout: fixed;
+		font-size: 0.9rem;
+	}
+
+	th,
+	td {
+		padding: 0.65rem 0.5rem;
+		overflow-wrap: anywhere;
+	}
+
+	th:first-child,
+	td:first-child {
+		width: 44%;
+	}
+
+	th:nth-child(2),
+	td:nth-child(2) {
+		width: 31%;
+	}
+
+	th:last-child,
+	td:last-child {
+		width: 25%;
+	}
+
 	.cookie-message {
 		flex-direction: column;
 		align-items: stretch;
@@ -744,6 +807,31 @@ p > .button {
 
 	h1 {
 		font-size: 2.2rem;
+	}
+}
+
+@media (max-width: 480px) {
+	.page-intro > p:last-of-type,
+	.info-box > p:last-of-type {
+		grid-template-columns: 1fr;
+	}
+
+	.info-box > p:last-of-type {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.info-box > p:last-of-type .button {
+		max-width: 190px;
+	}
+
+	h2 {
+		font-size: 1.75rem;
+	}
+
+	table {
+		font-size: 0.82rem;
 	}
 }
 
