@@ -1,3 +1,4 @@
+
 :root {
 	--bg: #F7F1E4;
 	--green: #1F4F3A;
@@ -154,14 +155,18 @@ section {
 	border-radius: 12px;
 }
 
-.hero-text {
-	margin-top: 2rem;
+.hero h1 {
+	margin-bottom: 1.5rem;
 }
 
-.hero-text p {
+.hero .button {
+	margin-bottom: 0.5rem;
+}
+
+.hero-text {
 	font-size: 1.2rem;
 	max-width: 700px;
-	margin: 1rem auto 1.5rem;
+	margin: 1.5rem auto 1.5rem;
 }
 
 
@@ -208,6 +213,12 @@ select:focus-visible {
 	display: grid;
 	grid-template-columns: repeat(3, 1fr);
 	gap: 2rem;
+}
+
+ul.card-grid,
+ul.activity-list,
+ul.ghana-list {
+	list-style: none;
 }
 
 .card {
@@ -299,6 +310,7 @@ select:focus-visible {
 }
 
 .accordion .accordion-content {
+	margin-bottom: 0;
 	background-color: var(--white);
 	padding: 1.5rem;
 }
@@ -330,6 +342,10 @@ select:focus-visible {
 
 .activity ul {
 	margin: 0 0 1.5rem 1.2rem;
+}
+
+ul.activity-list > li.activity {
+	list-style: none;
 }
 
 .activity li {
@@ -513,14 +529,14 @@ h1, h2, h3 {
 	letter-spacing: 0.02em;
 }
 
-.accordion-content p,
+p.accordion-content,
 .info-box p,
 .ghana-item p {
 	text-indent: 1em;
 }
 
 .page-intro p::first-letter,
-.hero-text p::first-letter {
+p.hero-text::first-letter {
 	font-size: 1.4em;
 	font-weight: 700;
 	color: var(--green);
