@@ -704,7 +704,7 @@ p > .button {
 
 /* ===== Smartphone: 768px and smaller ===== */
 @media (max-width: 768px) {
-		main {
+	main {
 		padding: 2rem 1.25rem;
 	}
 
@@ -780,7 +780,7 @@ p > .button {
 	th,
 	td {
 		padding: 0.65rem 0.5rem;
-		overflow-wrap: anywhere;
+		overflow-wrap: break-word;
 	}
 
 	th:first-child,
