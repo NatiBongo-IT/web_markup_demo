@@ -44,7 +44,7 @@
 			<h1>Booking</h1>
 			<p>Check what you need before you travel, compare activity prices, and send your booking request.</p>
 
-			<p>
+			<p class="button-row">
 				<a href="safety-tips.html" class="button">Safety Tips</a>
 				<a href="contact.html" class="button">Contact us</a>
 			</p>
@@ -105,17 +105,17 @@
 					<legend>Booking details</legend>
 					<p>
 						<label for="book-name">Full name</label>
-						<input type="text" id="book-name" name="name" placeholder="Your full name" required>
+						<input type="text" id="book-name" name="name" placeholder="Your full name" autocomplete="name" required>
 					</p>
 
 					<p>
 						<label for="book-email">Email</label>
-						<input type="email" id="book-email" name="email" placeholder="you@example.com" required>
+						<input type="email" id="book-email" name="email" placeholder="you@example.com" autocomplete="email" required>
 					</p>
 
 					<p>
 						<label for="book-activity">Activity</label>
-						<select id="book-activity" name="activity" required>
+						<select id="book-activity" name="activity" autocomplete="off" required>
 							<option value="">Choose an activity</option>
 							<option value="beach">Beach day with lunch</option>
 							<option value="safari">Mole National Park safari</option>
@@ -127,17 +127,17 @@
 
 					<p>
 						<label for="book-date">Date</label>
-						<input type="date" id="book-date" name="date" required>
+						<input type="date" id="book-date" name="date" autocomplete="off" required>
 					</p>
 
 					<p>
 						<label for="book-people">Number of people</label>
-						<input type="number" id="book-people" name="people" min="1" max="20" value="1" required>
+						<input type="number" id="book-people" name="people" min="1" max="20" value="1" autocomplete="off" required>
 					</p>
 
 					<p>
 						<label for="book-notes">Special requests</label>
-						<textarea id="book-notes" name="notes" placeholder="Tell us anything we should know"></textarea>
+						<textarea id="book-notes" name="notes" placeholder="Tell us anything we should know" autocomplete="off"></textarea>
 					</p>
 
 					<input type="submit" class="button" value="Send booking request">
@@ -148,7 +148,7 @@
 		<section class="info-box">
 				<h2>Need help?</h2>
 				<p>If you have questions, visit Contact or read the Safety Tips first.</p>
-				<p>
+				<p class="button-row">
 					<a href="contact.html" class="button">Contact us</a>
 					<a href="safety-tips.html" class="button">Safety Tips</a>
 				</p>
